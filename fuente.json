@@ -18,11 +18,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.6.0",
-          "date": "2026-11-24",
-          "localizedDescription": "• Nuevo planificador de vacaciones (Ajustes → «Planifica tus vacaciones», arriba del todo): marca tus semanas del año y ve al momento lo que te queda de vacaciones, festivos, permiso especial y fines de semana.\n• Normas como avisos: fechas con disponibilidad limitada, mínimos y máximos por tramo y meses permitidos. Se pueden leer de un PDF o de capturas, pegar desde el texto que te dé Siri, ChatGPT o Claude, importar en una plantilla o poner a mano.\n• Festivos de tu localidad y días sin cole de tu comunidad en el calendario del planificador.\n• Seguimiento de la propuesta (borrador, enviada, respondida), qué te han concedido o cambiado, PDF para entregar y paso de lo confirmado a tu calendario de Vacaciones.\n• La copia de seguridad incluye ahora también el planificador.\n• Ajustes → Datos más corto: las importaciones y la exportación en CSV están ahora en «Importar/exportar datos».",
-          "downloadURL": "https://github.com/timicalapp/TimiCal/releases/download/v1.6.0/TimiCal.ipa",
-          "size": 3475452,
+          "version": "1.6.1",
+          "date": "2026-12-03",
+          "localizedDescription": "• Corrige la hora al momento desde «Hoy»: toca un fichaje de hoy para ajustar la entrada o la salida, con − y + para moverla un minuto.\n• Deshacer: después de fichar sale «Deshacer» unos segundos, por si lo has pulsado sin querer.\n• Al fichar con el botón de Acción o Siri llega una notificación con la hora. Mantenla pulsada para moverla un minuto, deshacer el fichaje o abrir la app para editarlo (Ajustes → «Avisos de fichaje»).\n• Ajustes más corto: todo lo de los calendarios está junto en «Calendarios», y «Encoger la barra de pestañas» está ahora en «Formato y apariencia».",
+          "downloadURL": "https://github.com/timicalapp/TimiCal/releases/download/v1.6.1/TimiCal.ipa",
+          "size": 3559542,
           "minOSVersion": "17.0"
         }
       ],
