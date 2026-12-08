@@ -18,6 +18,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.0",
+          "date": "2026-12-08",
+          "localizedDescription": "• Cambios de horario: la app guarda una copia de tus turnos y, cada vez que la abres, la compara con el calendario de Trabajo. Si te cambian la hora de un turno, te ponen uno nuevo o te lo quitan (aunque sea dentro de meses), sale en la tarjeta «Cambios de horario» del Resumen, con el antes y el después, y un número en la pestaña Resumen mientras no lo hayas visto.\n• Mañanas y tardes: nueva tarjeta en el Resumen con cuántas semanas y cuántos días has trabajado (y tienes previstos) de mañana y de tarde en el mes, el trimestre y el año. Un turno es de tarde si empieza a las 12:00 o después.\n• Las dos tarjetas se pueden mover u ocultar en «Personalizar Resumen», y los cambios de horario van en la copia de seguridad.",
+          "downloadURL": "https://github.com/timicalapp/TimiCal/releases/download/v1.7.0/TimiCal.ipa",
+          "size": 3654391,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.6.1",
           "date": "2026-12-03",
           "localizedDescription": "• Corrige la hora al momento desde «Hoy»: toca un fichaje de hoy para ajustar la entrada o la salida, con − y + para moverla un minuto.\n• Deshacer: después de fichar sale «Deshacer» unos segundos, por si lo has pulsado sin querer.\n• Al fichar con el botón de Acción o Siri llega una notificación con la hora. Mantenla pulsada para moverla un minuto, deshacer el fichaje o abrir la app para editarlo (Ajustes → «Avisos de fichaje»).\n• Ajustes más corto: todo lo de los calendarios está junto en «Calendarios», y «Encoger la barra de pestañas» está ahora en «Formato y apariencia».",
