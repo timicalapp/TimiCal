@@ -18,6 +18,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.2",
+          "date": "2026-12-09",
+          "localizedDescription": "• «Revisa tus turnos» se ha movido a Ajustes, justo debajo de «Planifica tus vacaciones».\n• Nuevos periodos: «Desde hoy» (desde hoy hasta el último turno publicado, ideal cuando os dicen que los turnos son definitivos) y «Fechas», para elegir el día de inicio y el de fin.\n• Las revisiones guardadas se pueden volver a abrir tal como salieron, con sus avisos y sus datos. Desliza una para borrarla.\n• Toca un aviso para ver los turnos de alrededor (o la semana entera). Si ya lo has hablado y se queda así, márcalo como revisado y dejará de contar; si el turno cambia, vuelve a salir.\n• El PDF de la revisión se ve en pantalla antes de compartirlo o guardarlo en Archivos, como el del Resumen.",
+          "downloadURL": "https://github.com/timicalapp/TimiCal/releases/download/v1.7.2/TimiCal.ipa",
+          "size": 3888540,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.1",
           "date": "2026-12-09",
           "localizedDescription": "• Revisar turnos (Resumen → tarjeta «Cambios de horario» → «Revisar turnos»): elige el mes, el trimestre o el año y la app revisa tus turnos por ti. Avisa si hay menos de 12 h de descanso entre turnos, turnos de menos de 5 h (sin ticket restaurant), turnos en tu día libre fijo o en días de vacaciones, semanas con menos días libres de los que te tocan y semanas cuyas horas no cuadran con tu jornada.\n• También te da las horas de trabajo planificadas (sin descansos), los días con ticket restaurant, los festivos trabajados (festivos y domingos), los festivos del periodo, los días y semanas de mañana y de tarde, y las semanas seguidas de cada turno.\n• Cada revisión se guarda: si la repites, ves qué turnos han cambiado desde la anterior. Y puedes compartirla en PDF.\n• Nuevo en Ajustes: «Jornada y normas de turnos». Pon tus horas semanales y tus días libres fijos (si te cambian la jornada, añade la nueva desde esa fecha) y ajusta el descanso mínimo y el turno mínimo.",
