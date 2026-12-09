@@ -18,6 +18,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.1",
+          "date": "2026-12-09",
+          "localizedDescription": "• Revisar turnos (Resumen → tarjeta «Cambios de horario» → «Revisar turnos»): elige el mes, el trimestre o el año y la app revisa tus turnos por ti. Avisa si hay menos de 12 h de descanso entre turnos, turnos de menos de 5 h (sin ticket restaurant), turnos en tu día libre fijo o en días de vacaciones, semanas con menos días libres de los que te tocan y semanas cuyas horas no cuadran con tu jornada.\n• También te da las horas de trabajo planificadas (sin descansos), los días con ticket restaurant, los festivos trabajados (festivos y domingos), los festivos del periodo, los días y semanas de mañana y de tarde, y las semanas seguidas de cada turno.\n• Cada revisión se guarda: si la repites, ves qué turnos han cambiado desde la anterior. Y puedes compartirla en PDF.\n• Nuevo en Ajustes: «Jornada y normas de turnos». Pon tus horas semanales y tus días libres fijos (si te cambian la jornada, añade la nueva desde esa fecha) y ajusta el descanso mínimo y el turno mínimo.",
+          "downloadURL": "https://github.com/timicalapp/TimiCal/releases/download/v1.7.1/TimiCal.ipa",
+          "size": 3809957,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.0",
           "date": "2026-12-08",
           "localizedDescription": "• Cambios de horario: la app guarda una copia de tus turnos y, cada vez que la abres, la compara con el calendario de Trabajo. Si te cambian la hora de un turno, te ponen uno nuevo o te lo quitan (aunque sea dentro de meses), sale en la tarjeta «Cambios de horario» del Resumen, con el antes y el después, y un número en la pestaña Resumen mientras no lo hayas visto.\n• Mañanas y tardes: nueva tarjeta en el Resumen con cuántas semanas y cuántos días has trabajado (y tienes previstos) de mañana y de tarde en el mes, el trimestre y el año. Un turno es de tarde si empieza a las 12:00 o después.\n• Las dos tarjetas se pueden mover u ocultar en «Personalizar Resumen», y los cambios de horario van en la copia de seguridad.",
